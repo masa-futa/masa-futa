@@ -29,6 +29,13 @@ from pathlib import Path
 USER = os.environ.get("PROFILE_USER", "masa-futa")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 OUT_DIR = Path(os.environ.get("OUT_DIR", "assets"))
+README = Path(os.environ.get("README", "README.md"))
+
+# PROJECTS: public / non-fork / non-archived repos, most recently pushed first
+PROJECT_COUNT = 4
+PROJECT_EXCLUDE = {USER, "policy"}
+PROJECTS_START = "<!-- PROJECTS:START -->"
+PROJECTS_END = "<!-- PROJECTS:END -->"
 
 HEADER_LINES = [
     "Hi, I'm masa-futa 👋",
@@ -141,8 +148,15 @@ def fetch(today: dt.date) -> dict:
             break
         cursor = r["pageInfo"]["endCursor"]
 
+    # recently pushed public repositories for the PROJECTS list
+    pres = gql(f"""query{{user(login:"{USER}"){{repositories(ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,
+        first:30,orderBy:{{field:PUSHED_AT,direction:DESC}}){{
+        nodes{{name url description isArchived primaryLanguage{{name}}}}}}}}}}""")["user"]["repositories"]["nodes"]
+    projects = [r for r in pres if not r["isArchived"] and r["name"] not in PROJECT_EXCLUDE][:PROJECT_COUNT]
+
     cal = u["contributionsCollection"]["contributionCalendar"]
     return {
+        "projects": projects,
         "calendar": cal,
         "monthly": monthly,
         "lifetime": {
@@ -482,6 +496,34 @@ def render_activity(d: dict, t: dict) -> str:
     return card(height, t, "\n".join(out), defs_s)
 
 
+# --------------------------------------------------------------------------- README projects
+
+def render_projects(projects: list[dict]) -> str:
+    lines = []
+    for r in projects:
+        desc = (r["description"] or "").strip()
+        if len(desc) > 60:
+            desc = desc[:59].rstrip() + "…"
+        lang = (r["primaryLanguage"] or {}).get("name")
+        meta = " · ".join(x for x in (desc, lang) if x)
+        lines.append(f"- [{r['name']}]({r['url']})" + (f" <sub>{escape(meta, quote=False)}</sub>" if meta else ""))
+    return "\n".join(lines)
+
+
+def update_readme(projects: list[dict]) -> None:
+    if not README.exists():
+        return
+    src = README.read_text(encoding="utf-8")
+    start, end = src.find(PROJECTS_START), src.find(PROJECTS_END)
+    if start < 0 or end < start:
+        print(f"skip README: markers {PROJECTS_START} / {PROJECTS_END} not found", file=sys.stderr)
+        return
+    body = render_projects(projects)
+    new = src[: start + len(PROJECTS_START)] + "\n" + body + "\n" + src[end:]
+    if new != src:
+        README.write_text(new, encoding="utf-8")
+
+
 # --------------------------------------------------------------------------- main
 
 def main() -> int:
@@ -495,7 +537,8 @@ def main() -> int:
         (OUT_DIR / f"header-{name}.svg").write_text(render_header(t), encoding="utf-8")
         (OUT_DIR / f"contributions-{name}.svg").write_text(render_contributions(data, t, today), encoding="utf-8")
         (OUT_DIR / f"activity-{name}.svg").write_text(render_activity(data, t), encoding="utf-8")
-    print(f"wrote cards to {OUT_DIR}/")
+    update_readme(data["projects"])
+    print(f"wrote cards to {OUT_DIR}/ and projects to {README}")
     return 0
 
 

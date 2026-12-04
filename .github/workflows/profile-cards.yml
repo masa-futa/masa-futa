@@ -35,7 +35,7 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add assets
+          git add assets README.md
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
