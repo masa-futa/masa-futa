@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="418" viewBox="0 0 800 418">
+<defs>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0969da" stop-opacity=".06"/>
+    <stop offset=".45" stop-color="#0969da" stop-opacity="0"/>
+    <stop offset="1" stop-color="#8250df" stop-opacity=".05"/>
+  </linearGradient>
+  <linearGradient id="rf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0969da" stop-opacity=".32"/><stop offset="1" stop-color="#8250df" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="rs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/></linearGradient>
+  <radialGradient id="rbg"><stop offset="0" stop-color="#0969da" stop-opacity=".08"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a7f37" stop-opacity=".45"/><stop offset="1" stop-color="#1a7f37" stop-opacity="0"/></linearGradient>
+  <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0969da" stop-opacity=".3"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+  <linearGradient id="gs" x1="362" x2="770" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a7f37" stop-opacity=".55"/><stop offset="1" stop-color="#1a7f37"/></linearGradient>
+  <linearGradient id="lg0" x1="0" x2="1"><stop offset="0" stop-color="#00B4AB"/><stop offset="1" stop-color="#00B4AB" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg1" x1="0" x2="1"><stop offset="0" stop-color="#F05138"/><stop offset="1" stop-color="#F05138" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg2" x1="0" x2="1"><stop offset="0" stop-color="#3178c6"/><stop offset="1" stop-color="#3178c6" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg3" x1="0" x2="1"><stop offset="0" stop-color="#3572A5"/><stop offset="1" stop-color="#3572A5" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg4" x1="0" x2="1"><stop offset="0" stop-color="#663399"/><stop offset="1" stop-color="#663399" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg5" x1="0" x2="1"><stop offset="0" stop-color="#438eff"/><stop offset="1" stop-color="#438eff" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg6" x1="0" x2="1"><stop offset="0" stop-color="#89e051"/><stop offset="1" stop-color="#89e051" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="lg7" x1="0" x2="1"><stop offset="0" stop-color="#8b949e"/><stop offset="1" stop-color="#8b949e" stop-opacity=".7"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="799" height="417" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x=".5" y=".5" width="799" height="417" rx="8" fill="url(#cardbg)"/>
+<text x="24.0" y="30.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#0969da" text-anchor="start" letter-spacing="1.4">OVERALL</text>
+<text x="330.0" y="30.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#0969da" text-anchor="start" letter-spacing="1.4">MONTHLY CONTRIBUTIONS</text>
+<circle cx="165" cy="150" r="90" fill="url(#rbg)"/>
+<polygon points="165.0,129.5 184.5,143.7 177.0,166.6 153.0,166.6 145.5,143.7" fill="none" stroke="#eaeef2"/>
+<polygon points="165.0,109.0 204.0,137.3 189.1,183.2 140.9,183.2 126.0,137.3" fill="none" stroke="#eaeef2"/>
+<polygon points="165.0,88.5 223.5,131.0 201.1,199.8 128.9,199.8 106.5,131.0" fill="none" stroke="#eaeef2"/>
+<polygon points="165.0,68.0 243.0,124.7 213.2,216.3 116.8,216.3 87.0,124.7" fill="none" stroke="#eaeef2"/>
+<line x1="165" y1="150" x2="165.0" y2="68.0" stroke="#eaeef2"/>
+<line x1="165" y1="150" x2="243.0" y2="124.7" stroke="#eaeef2"/>
+<line x1="165" y1="150" x2="213.2" y2="216.3" stroke="#eaeef2"/>
+<line x1="165" y1="150" x2="116.8" y2="216.3" stroke="#eaeef2"/>
+<line x1="165" y1="150" x2="87.0" y2="124.7" stroke="#eaeef2"/>
+<text x="169.0" y="132.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#6e7781" text-anchor="start">10</text>
+<text x="169.0" y="112.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#6e7781" text-anchor="start">100</text>
+<text x="169.0" y="91.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#6e7781" text-anchor="start">1k</text>
+<polygon points="165.0,90.9 225.7,130.3 178.4,168.5 128.7,199.9 101.9,129.5" fill="url(#rf)" stroke="url(#rs)" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="165.0" cy="90.9" r="2.8" fill="url(#rs)"/>
+<circle cx="225.7" cy="130.3" r="2.8" fill="url(#rs)"/>
+<circle cx="178.4" cy="168.5" r="2.8" fill="url(#rs)"/>
+<circle cx="128.7" cy="199.9" r="2.8" fill="url(#rs)"/>
+<circle cx="101.9" cy="129.5" r="2.8" fill="url(#rs)"/>
+<text x="165.0" y="44.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#1f2328" text-anchor="middle">Commits</text>
+<text x="165.0" y="57.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#6e7781" text-anchor="middle">764</text>
+<text x="256.0" y="114.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#1f2328" text-anchor="start">PRs</text>
+<text x="256.0" y="127.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#6e7781" text-anchor="start">1,303</text>
+<text x="219.0" y="238.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#1f2328" text-anchor="start">Reviews</text>
+<text x="219.0" y="251.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#6e7781" text-anchor="start">13</text>
+<text x="111.0" y="238.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#1f2328" text-anchor="end">Issues</text>
+<text x="111.0" y="251.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#6e7781" text-anchor="end">1,024</text>
+<text x="74.0" y="114.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#1f2328" text-anchor="end">Comments</text>
+<text x="74.0" y="127.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#6e7781" text-anchor="end">1,729</text>
+<line x1="362" x2="770" y1="236.0" y2="236.0" stroke="#eaeef2"/>
+<text x="356.0" y="239.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">0</text>
+<line x1="362" x2="770" y1="198.4" y2="198.4" stroke="#eaeef2"/>
+<text x="356.0" y="201.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">50</text>
+<line x1="362" x2="770" y1="160.8" y2="160.8" stroke="#eaeef2"/>
+<text x="356.0" y="163.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">100</text>
+<line x1="362" x2="770" y1="123.2" y2="123.2" stroke="#eaeef2"/>
+<text x="356.0" y="126.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">150</text>
+<line x1="362" x2="770" y1="85.6" y2="85.6" stroke="#eaeef2"/>
+<text x="356.0" y="88.6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">200</text>
+<line x1="362" x2="770" y1="48.0" y2="48.0" stroke="#eaeef2"/>
+<text x="356.0" y="51.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="end">250</text>
+<text x="362.0" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="middle">25-01</text>
+<text x="468.4" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="middle">25-07</text>
+<text x="574.9" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="middle">26-01</text>
+<text x="681.3" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="middle">26-07</text>
+<text x="770.0" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#6e7781" text-anchor="middle">26-12</text>
+<polygon fill="url(#ga)" points="362.0,236.0 362.0,215.7 379.7,236.0 397.5,236.0 415.2,236.0 433.0,219.5 450.7,236.0 468.4,236.0 486.2,236.0 503.9,236.0 521.7,236.0 539.4,236.0 557.1,236.0 574.9,236.0 592.6,236.0 610.3,236.0 628.1,220.2 645.8,212.7 663.6,235.2 681.3,218.0 699.0,234.5 716.8,235.2 734.5,75.8 752.3,66.0 770.0,201.4 770.0,236.0"/>
+<polygon fill="url(#gb)" points="362.0,236.0 362.0,234.5 379.7,236.0 397.5,236.0 415.2,236.0 433.0,230.0 450.7,236.0 468.4,236.0 486.2,236.0 503.9,236.0 521.7,236.0 539.4,236.0 557.1,236.0 574.9,236.0 592.6,236.0 610.3,236.0 628.1,236.0 645.8,236.0 663.6,236.0 681.3,229.2 699.0,236.0 716.8,236.0 734.5,192.4 752.3,219.5 770.0,217.2 770.0,236.0"/>
+<polyline fill="none" stroke="#8250df" stroke-width="1.8" stroke-dasharray="2 3" stroke-linejoin="round" points="362.0,235.2 379.7,236.0 397.5,236.0 415.2,234.5 433.0,233.7 450.7,236.0 468.4,236.0 486.2,236.0 503.9,236.0 521.7,236.0 539.4,236.0 557.1,236.0 574.9,236.0 592.6,236.0 610.3,233.0 628.1,236.0 645.8,236.0 663.6,236.0 681.3,236.0 699.0,236.0 716.8,236.0 734.5,236.0 752.3,235.2 770.0,233.7"/>
+<polyline fill="none" stroke="#0969da" stroke-width="1.8" stroke-dasharray="5 3" stroke-linejoin="round" points="362.0,234.5 379.7,236.0 397.5,236.0 415.2,236.0 433.0,230.0 450.7,236.0 468.4,236.0 486.2,236.0 503.9,236.0 521.7,236.0 539.4,236.0 557.1,236.0 574.9,236.0 592.6,236.0 610.3,236.0 628.1,236.0 645.8,236.0 663.6,236.0 681.3,229.2 699.0,236.0 716.8,236.0 734.5,192.4 752.3,219.5 770.0,217.2"/>
+<polyline fill="none" stroke="url(#gs)" stroke-width="2" stroke-linejoin="round" points="362.0,215.7 379.7,236.0 397.5,236.0 415.2,236.0 433.0,219.5 450.7,236.0 468.4,236.0 486.2,236.0 503.9,236.0 521.7,236.0 539.4,236.0 557.1,236.0 574.9,236.0 592.6,236.0 610.3,236.0 628.1,220.2 645.8,212.7 663.6,235.2 681.3,218.0 699.0,234.5 716.8,235.2 734.5,75.8 752.3,66.0 770.0,201.4"/>
+<line x1="456.0" x2="472.0" y1="272" y2="272" stroke="#1a7f37" stroke-width="2"/>
+<text x="478.0" y="276.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#6e7781" text-anchor="start">Commits</text>
+<line x1="536.0" x2="552.0" y1="272" y2="272" stroke="#0969da" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="558.0" y="276.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#6e7781" text-anchor="start">PRs</text>
+<line x1="616.0" x2="632.0" y1="272" y2="272" stroke="#8250df" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="638.0" y="276.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#6e7781" text-anchor="start">Reviews</text>
+<line x1="24" x2="776" y1="300" y2="300" stroke="#eaeef2"/>
+<text x="24.0" y="328.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#0969da" text-anchor="start" letter-spacing="1.4">LANGUAGES</text>
+<clipPath id="barclip"><rect x="24" y="342" width="752" height="8" rx="4"/></clipPath><g clip-path="url(#barclip)">
+<rect x="24.0" y="342" width="301.0" height="8" fill="url(#lg0)"/>
+<rect x="327.0" y="342" width="222.0" height="8" fill="url(#lg1)"/>
+<rect x="551.0" y="342" width="158.0" height="8" fill="url(#lg2)"/>
+<rect x="711.0" y="342" width="11.8" height="8" fill="url(#lg3)"/>
+<rect x="724.8" y="342" width="8.4" height="8" fill="url(#lg4)"/>
+<rect x="735.2" y="342" width="7.5" height="8" fill="url(#lg5)"/>
+<rect x="744.7" y="342" width="5.1" height="8" fill="url(#lg6)"/>
+<rect x="751.8" y="342" width="22.2" height="8" fill="url(#lg7)"/>
+</g>
+<circle cx="28.0" cy="368" r="4" fill="#00B4AB"/>
+<text x="37.0" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Dart<tspan fill="#6e7781" font-size="12" font-weight="400"> 40.3%</tspan></text>
+<circle cx="178.4" cy="368" r="4" fill="#F05138"/>
+<text x="187.4" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Swift<tspan fill="#6e7781" font-size="12" font-weight="400"> 29.8%</tspan></text>
+<circle cx="328.8" cy="368" r="4" fill="#3178c6"/>
+<text x="337.8" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">TypeScript<tspan fill="#6e7781" font-size="12" font-weight="400"> 21.3%</tspan></text>
+<circle cx="479.2" cy="368" r="4" fill="#3572A5"/>
+<text x="488.2" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Python<tspan fill="#6e7781" font-size="12" font-weight="400"> 1.8%</tspan></text>
+<circle cx="629.6" cy="368" r="4" fill="#663399"/>
+<text x="638.6" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">CSS<tspan fill="#6e7781" font-size="12" font-weight="400"> 1.4%</tspan></text>
+<circle cx="28.0" cy="390" r="4" fill="#438eff"/>
+<text x="37.0" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Objective-C<tspan fill="#6e7781" font-size="12" font-weight="400"> 1.3%</tspan></text>
+<circle cx="178.4" cy="390" r="4" fill="#89e051"/>
+<text x="187.4" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Shell<tspan fill="#6e7781" font-size="12" font-weight="400"> 0.9%</tspan></text>
+<circle cx="328.8" cy="390" r="4" fill="#8b949e"/>
+<text x="337.8" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#3d444d" font-weight="400">Other<tspan fill="#6e7781" font-size="12" font-weight="400"> 3.2%</tspan></text>
+</svg>

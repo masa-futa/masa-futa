@@ -1,43 +1,33 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-dark.svg" alt="Hi, I'm masa-futa — Mobile Developer (Flutter / Swift / Kotlin)" width="800">
+</picture>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=280&section=header&text=Hi%20there%20👋&fontSize=80&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20masa-futa's%20GitHub&descAlignY=55&descAlign=50)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
+  <img src="./assets/contributions-dark.svg" alt="Contributions" width="800">
+</picture>
 
-## 🚀 Mobile Developer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img src="./assets/activity-dark.svg" alt="Activity" width="800">
+</picture>
 
-> Passionate about creating beautiful and functional applications across platforms
+###### PROJECTS
 
----
+- [widget-lab](https://github.com/masa-futa/widget-lab) <sub>Flutter Widget の比較カタログ</sub>
+- [astra-loom](https://github.com/masa-futa/astra-loom) <sub>天文データで遊ぶ星空アプリ</sub>
+- [scenario_patrol](https://github.com/masa-futa/scenario_patrol) <sub>YAML から Patrol の E2E テストを生成</sub>
+- [feed-slack-bot](https://github.com/masa-futa/feed-slack-bot) <sub>Flutter / iOS ニュースを Slack へ</sub>
 
-### 💻 Tech Stack
-
-#### Mobile Development
-[![Mobile Skills](https://skillicons.dev/icons?i=swift,kotlin,flutter,dart,firebase,supabase&theme=dark)](https://skillicons.dev)
-
-#### Web Development
-[![Web Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css&theme=dark)](https://skillicons.dev)
-
-#### Tools & Others
-[![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,githubactions,figma,python&theme=dark)](https://skillicons.dev)
-
----
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=masa-futa&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=1"/>
-</p>
-
----
-
-### 📫 Connect with me
+###### STACK
 
 <p align="center">
-  <a href="https://github.com/masa-futa">
-    <img src="https://img.shields.io/badge/GitHub-masa--futa-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,flutter,dart,firebase,supabase&theme=dark" alt="Swift, Kotlin, Flutter, Dart, Firebase, Supabase"><br>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,githubactions,figma&theme=dark" alt="TypeScript, React, Next.js, Python, GitHub Actions, Figma">
 </p>
 
----
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer)
-
-</div>
+<p align="center"><sub>Cards are updated daily by <a href="./.github/workflows/profile-cards.yml">GitHub Actions</a></sub></p>
