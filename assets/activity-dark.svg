@@ -37,16 +37,16 @@
 <text x="169.0" y="132.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#7d8590" text-anchor="start">10</text>
 <text x="169.0" y="112.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#7d8590" text-anchor="start">100</text>
 <text x="169.0" y="91.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#7d8590" text-anchor="start">1k</text>
-<polygon points="165.0,70.6 226.0,130.2 198.2,195.7 128.7,199.9 101.7,129.4" fill="url(#rf)" stroke="url(#rs)" stroke-width="1.8" stroke-linejoin="round"/>
-<circle cx="165.0" cy="70.6" r="2.8" fill="url(#rs)"/>
-<circle cx="226.0" cy="130.2" r="2.8" fill="url(#rs)"/>
+<polygon points="165.0,70.5 226.2,130.1 198.2,195.7 128.7,199.9 101.7,129.4" fill="url(#rf)" stroke="url(#rs)" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="165.0" cy="70.5" r="2.8" fill="url(#rs)"/>
+<circle cx="226.2" cy="130.1" r="2.8" fill="url(#rs)"/>
 <circle cx="198.2" cy="195.7" r="2.8" fill="url(#rs)"/>
 <circle cx="128.7" cy="199.9" r="2.8" fill="url(#rs)"/>
 <circle cx="101.7" cy="129.4" r="2.8" fill="url(#rs)"/>
 <text x="165.0" y="44.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="middle">Commits</text>
-<text x="165.0" y="57.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7d8590" text-anchor="middle">7,486</text>
+<text x="165.0" y="57.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7d8590" text-anchor="middle">7,540</text>
 <text x="256.0" y="114.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">PRs</text>
-<text x="256.0" y="127.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7d8590" text-anchor="start">1,352</text>
+<text x="256.0" y="127.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7d8590" text-anchor="start">1,371</text>
 <text x="219.0" y="238.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Reviews</text>
 <text x="219.0" y="251.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#7d8590" text-anchor="start">571</text>
 <text x="111.0" y="238.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="end">Issues</text>
@@ -70,11 +70,11 @@
 <text x="574.9" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#7d8590" text-anchor="middle">26-01</text>
 <text x="681.3" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#7d8590" text-anchor="middle">26-07</text>
 <text x="770.0" y="252.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#7d8590" text-anchor="middle">26-12</text>
-<polygon fill="url(#ga)" points="362.0,236.0 362.0,234.0 379.7,236.0 397.5,236.0 415.2,235.0 433.0,234.3 450.7,235.3 468.4,233.3 486.2,234.7 503.9,233.6 521.7,230.1 539.4,230.7 557.1,225.5 574.9,226.8 592.6,227.3 610.3,225.2 628.1,221.3 645.8,212.2 663.6,201.9 681.3,218.0 699.0,217.4 716.8,194.6 734.5,58.3 752.3,146.0 770.0,211.4 770.0,236.0"/>
-<polygon fill="url(#gb)" points="362.0,236.0 362.0,235.8 379.7,236.0 397.5,236.0 415.2,235.8 433.0,235.4 450.7,235.9 468.4,235.7 486.2,235.7 503.9,235.7 521.7,235.5 539.4,235.1 557.1,235.2 574.9,235.3 592.6,234.2 610.3,234.6 628.1,234.6 645.8,233.7 663.6,229.8 681.3,231.6 699.0,233.4 716.8,227.4 734.5,208.3 752.3,217.0 770.0,224.8 770.0,236.0"/>
+<polygon fill="url(#ga)" points="362.0,236.0 362.0,234.0 379.7,236.0 397.5,236.0 415.2,235.0 433.0,234.3 450.7,235.3 468.4,233.3 486.2,234.7 503.9,233.6 521.7,230.1 539.4,230.7 557.1,225.5 574.9,226.8 592.6,227.3 610.3,225.2 628.1,221.3 645.8,212.2 663.6,201.9 681.3,218.0 699.0,217.4 716.8,194.6 734.5,58.3 752.3,146.0 770.0,207.3 770.0,236.0"/>
+<polygon fill="url(#gb)" points="362.0,236.0 362.0,235.8 379.7,236.0 397.5,236.0 415.2,235.8 433.0,235.4 450.7,235.9 468.4,235.7 486.2,235.7 503.9,235.7 521.7,235.5 539.4,235.1 557.1,235.2 574.9,235.3 592.6,234.2 610.3,234.6 628.1,234.6 645.8,233.7 663.6,229.8 681.3,231.6 699.0,233.4 716.8,227.4 734.5,208.3 752.3,217.0 770.0,223.4 770.0,236.0"/>
 <polyline fill="none" stroke="#bc8cff" stroke-width="1.8" stroke-dasharray="2 3" stroke-linejoin="round" points="362.0,235.9 379.7,236.0 397.5,236.0 415.2,235.8 433.0,235.8 450.7,235.9 468.4,235.4 486.2,235.6 503.9,235.8 521.7,235.5 539.4,234.9 557.1,234.8 574.9,233.5 592.6,234.0 610.3,231.9 628.1,233.7 645.8,231.3 663.6,228.0 681.3,230.5 699.0,233.5 716.8,233.1 734.5,234.2 752.3,234.9 770.0,235.1"/>
-<polyline fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-dasharray="5 3" stroke-linejoin="round" points="362.0,235.8 379.7,236.0 397.5,236.0 415.2,235.8 433.0,235.4 450.7,235.9 468.4,235.7 486.2,235.7 503.9,235.7 521.7,235.5 539.4,235.1 557.1,235.2 574.9,235.3 592.6,234.2 610.3,234.6 628.1,234.6 645.8,233.7 663.6,229.8 681.3,231.6 699.0,233.4 716.8,227.4 734.5,208.3 752.3,217.0 770.0,224.8"/>
-<polyline fill="none" stroke="url(#gs)" stroke-width="2" stroke-linejoin="round" points="362.0,234.0 379.7,236.0 397.5,236.0 415.2,235.0 433.0,234.3 450.7,235.3 468.4,233.3 486.2,234.7 503.9,233.6 521.7,230.1 539.4,230.7 557.1,225.5 574.9,226.8 592.6,227.3 610.3,225.2 628.1,221.3 645.8,212.2 663.6,201.9 681.3,218.0 699.0,217.4 716.8,194.6 734.5,58.3 752.3,146.0 770.0,211.4"/>
+<polyline fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-dasharray="5 3" stroke-linejoin="round" points="362.0,235.8 379.7,236.0 397.5,236.0 415.2,235.8 433.0,235.4 450.7,235.9 468.4,235.7 486.2,235.7 503.9,235.7 521.7,235.5 539.4,235.1 557.1,235.2 574.9,235.3 592.6,234.2 610.3,234.6 628.1,234.6 645.8,233.7 663.6,229.8 681.3,231.6 699.0,233.4 716.8,227.4 734.5,208.3 752.3,217.0 770.0,223.4"/>
+<polyline fill="none" stroke="url(#gs)" stroke-width="2" stroke-linejoin="round" points="362.0,234.0 379.7,236.0 397.5,236.0 415.2,235.0 433.0,234.3 450.7,235.3 468.4,233.3 486.2,234.7 503.9,233.6 521.7,230.1 539.4,230.7 557.1,225.5 574.9,226.8 592.6,227.3 610.3,225.2 628.1,221.3 645.8,212.2 663.6,201.9 681.3,218.0 699.0,217.4 716.8,194.6 734.5,58.3 752.3,146.0 770.0,207.3"/>
 <line x1="456.0" x2="472.0" y1="272" y2="272" stroke="#3fb950" stroke-width="2"/>
 <text x="478.0" y="276.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Commits</text>
 <line x1="536.0" x2="552.0" y1="272" y2="272" stroke="#58a6ff" stroke-width="2" stroke-dasharray="5 3"/>
@@ -84,27 +84,27 @@
 <line x1="24" x2="776" y1="300" y2="300" stroke="#21262d"/>
 <text x="24.0" y="328.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="start" letter-spacing="1.4">LANGUAGES</text>
 <clipPath id="barclip"><rect x="24" y="342" width="752" height="8" rx="4"/></clipPath><g clip-path="url(#barclip)">
-<rect x="24.0" y="342" width="306.4" height="8" fill="url(#lg0)"/>
-<rect x="332.4" y="342" width="203.7" height="8" fill="url(#lg1)"/>
-<rect x="538.0" y="342" width="158.4" height="8" fill="url(#lg2)"/>
-<rect x="698.5" y="342" width="13.4" height="8" fill="url(#lg3)"/>
-<rect x="713.8" y="342" width="12.3" height="8" fill="url(#lg4)"/>
-<rect x="728.2" y="342" width="6.7" height="8" fill="url(#lg5)"/>
+<rect x="24.0" y="342" width="307.6" height="8" fill="url(#lg0)"/>
+<rect x="333.6" y="342" width="203.8" height="8" fill="url(#lg1)"/>
+<rect x="539.4" y="342" width="156.7" height="8" fill="url(#lg2)"/>
+<rect x="698.1" y="342" width="13.9" height="8" fill="url(#lg3)"/>
+<rect x="714.0" y="342" width="12.2" height="8" fill="url(#lg4)"/>
+<rect x="728.3" y="342" width="6.6" height="8" fill="url(#lg5)"/>
 <rect x="736.9" y="342" width="4.8" height="8" fill="url(#lg6)"/>
 <rect x="743.7" y="342" width="30.3" height="8" fill="url(#lg7)"/>
 </g>
 <circle cx="28.0" cy="368" r="4" fill="#00B4AB"/>
-<text x="37.0" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Dart<tspan fill="#7d8590" font-size="12" font-weight="400"> 41.0%</tspan></text>
+<text x="37.0" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Dart<tspan fill="#7d8590" font-size="12" font-weight="400"> 41.2%</tspan></text>
 <circle cx="178.4" cy="368" r="4" fill="#F05138"/>
-<text x="187.4" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Swift<tspan fill="#7d8590" font-size="12" font-weight="400"> 27.3%</tspan></text>
+<text x="187.4" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Swift<tspan fill="#7d8590" font-size="12" font-weight="400"> 27.4%</tspan></text>
 <circle cx="328.8" cy="368" r="4" fill="#3178c6"/>
-<text x="337.8" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">TypeScript<tspan fill="#7d8590" font-size="12" font-weight="400"> 21.3%</tspan></text>
+<text x="337.8" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">TypeScript<tspan fill="#7d8590" font-size="12" font-weight="400"> 21.1%</tspan></text>
 <circle cx="479.2" cy="368" r="4" fill="#3572A5"/>
-<text x="488.2" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Python<tspan fill="#7d8590" font-size="12" font-weight="400"> 2.0%</tspan></text>
+<text x="488.2" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Python<tspan fill="#7d8590" font-size="12" font-weight="400"> 2.1%</tspan></text>
 <circle cx="629.6" cy="368" r="4" fill="#663399"/>
 <text x="638.6" y="372.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">CSS<tspan fill="#7d8590" font-size="12" font-weight="400"> 1.9%</tspan></text>
 <circle cx="28.0" cy="390" r="4" fill="#438eff"/>
-<text x="37.0" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Objective-C<tspan fill="#7d8590" font-size="12" font-weight="400"> 1.2%</tspan></text>
+<text x="37.0" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">Objective-C<tspan fill="#7d8590" font-size="12" font-weight="400"> 1.1%</tspan></text>
 <circle cx="178.4" cy="390" r="4" fill="#fcb32c"/>
 <text x="187.4" y="394.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" fill="#b1bac4" font-weight="400">MDX<tspan fill="#7d8590" font-size="12" font-weight="400"> 0.9%</tspan></text>
 <circle cx="328.8" cy="390" r="4" fill="#8b949e"/>

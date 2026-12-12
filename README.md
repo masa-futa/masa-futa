@@ -20,9 +20,9 @@
 
 <!-- PROJECTS:START -->
 - [scenario_patrol](https://github.com/masa-futa/scenario_patrol) <sub>Generate Patrol E2E tests (Dart) from YAML scenarios · Dart</sub>
-- [widget-lab](https://github.com/masa-futa/widget-lab) <sub>Flutter の Widget を、プロパティを付けた／付けないで触って比べるカタログアプリ · Dart</sub>
 - [flutter_boiler_template](https://github.com/masa-futa/flutter_boiler_template) <sub>Dart</sub>
 - [feed-slack-bot](https://github.com/masa-futa/feed-slack-bot) <sub>RSS feeds to Slack - Flutter/Dart &amp; Swift/iOS news · Python</sub>
+- [astra-loom](https://github.com/masa-futa/astra-loom) <sub>Interactive stargazing app with astronomically accurate sky… · Kotlin</sub>
 <!-- PROJECTS:END -->
 
 ###### STACK

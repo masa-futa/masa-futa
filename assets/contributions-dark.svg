@@ -14,7 +14,7 @@
 <rect x=".5" y=".5" width="799" height="399" rx="8" fill="#0d1117" stroke="#30363d"/>
 <rect x=".5" y=".5" width="799" height="399" rx="8" fill="url(#cardbg)"/>
 <text x="24.0" y="30.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="start" letter-spacing="1.4">CONTRIBUTIONS</text>
-<text x="24.0" y="56.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#e6edf3" font-weight="600">9,091<tspan fill="#7d8590" font-size="12" font-weight="400">  contributions in the last year</tspan></text>
+<text x="24.0" y="56.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#e6edf3" font-weight="600">9,164<tspan fill="#7d8590" font-size="12" font-weight="400">  contributions in the last year</tspan></text>
 <rect x="30.5" y="70" width="11" height="11" rx="2" fill="#161b22" stroke="#7f7f7f" stroke-opacity=".08"><title>2025-12-07: 0</title></rect>
 <rect x="30.5" y="84" width="11" height="11" rx="2" fill="#26a641" stroke="#7f7f7f" stroke-opacity=".08"><title>2025-12-08: 16</title></rect>
 <rect x="30.5" y="98" width="11" height="11" rx="2" fill="#26a641" stroke="#7f7f7f" stroke-opacity=".08"><title>2025-12-09: 13</title></rect>
@@ -384,7 +384,8 @@
 <rect x="758.5" y="98" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-08: 57</title></rect>
 <rect x="758.5" y="112" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-09: 32</title></rect>
 <rect x="758.5" y="126" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-10: 56</title></rect>
-<rect x="758.5" y="140" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-11: 50</title></rect>
+<rect x="758.5" y="140" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-11: 66</title></rect>
+<rect x="758.5" y="154" width="11" height="11" rx="2" fill="#39d353" stroke="#7f7f7f" stroke-opacity=".08"><title>2026-12-12: 57</title></rect>
 <text x="24.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Dec 2025 – Dec 2026</text>
 <text x="673.0" y="180.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="end">Less</text>
 <rect x="679" y="171" width="10" height="10" rx="2" fill="#161b22"/>
@@ -397,43 +398,43 @@
 <text x="24.0" y="226.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="start" letter-spacing="1.4">STATS</text>
 <text x="408.0" y="226.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="start" letter-spacing="1.4">DAY OF WEEK</text>
 <text x="24.0" y="250.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Avg</text>
-<text x="24.0" y="272.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">24.6<tspan fill="#7d8590" font-size="11" font-weight="400"> /day</tspan></text>
+<text x="24.0" y="272.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">24.7<tspan fill="#7d8590" font-size="11" font-weight="400"> /day</tspan></text>
 <text x="194.0" y="250.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Peak</text>
 <text x="194.0" y="272.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">241<tspan fill="#7d8590" font-size="11" font-weight="400"> /day</tspan></text>
 <text x="24.0" y="296.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Active days</text>
-<text x="24.0" y="318.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start">290</text>
+<text x="24.0" y="318.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start">291</text>
 <text x="194.0" y="296.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Current streak</text>
-<text x="194.0" y="318.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">26<tspan fill="#7d8590" font-size="11" font-weight="400"> days</tspan></text>
+<text x="194.0" y="318.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">27<tspan fill="#7d8590" font-size="11" font-weight="400"> days</tspan></text>
 <text x="24.0" y="342.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Longest streak</text>
 <text x="24.0" y="364.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" text-anchor="start" fill="#e6edf3" font-weight="600">44<tspan fill="#7d8590" font-size="11" font-weight="400"> days</tspan></text>
 <text x="194.0" y="342.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#7d8590" text-anchor="start">Total (all time)</text>
-<text x="194.0" y="364.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start">10,493</text>
+<text x="194.0" y="364.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start">10,566</text>
 <text x="408.0" y="254.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Sun</text>
 <rect x="444.0" y="246" width="236.0" height="9" rx="4.5" fill="#21262d"/>
 <rect x="444.0" y="246" width="89.3" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="254.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">714<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (7.9%)</tspan></text>
+<text x="776.0" y="254.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">714<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (7.8%)</tspan></text>
 <text x="408.0" y="274.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Mon</text>
 <rect x="444.0" y="266" width="236.0" height="9" rx="4.5" fill="#21262d"/>
 <rect x="444.0" y="266" width="197.3" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="274.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,577<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (17.3%)</tspan></text>
+<text x="776.0" y="274.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,577<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (17.2%)</tspan></text>
 <text x="408.0" y="294.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Tue</text>
 <rect x="444.0" y="286" width="236.0" height="9" rx="4.5" fill="#21262d"/>
 <rect x="444.0" y="286" width="178.6" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="294.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,427<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (15.7%)</tspan></text>
+<text x="776.0" y="294.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,427<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (15.6%)</tspan></text>
 <text x="408.0" y="314.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Wed</text>
 <rect x="444.0" y="306" width="236.0" height="9" rx="4.5" fill="#21262d"/>
 <rect x="444.0" y="306" width="236.0" height="9" rx="4.5" fill="url(#dowtop)" filter="url(#glow)"/>
-<text x="776.0" y="314.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,886<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (20.7%)</tspan></text>
+<text x="776.0" y="314.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,886<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (20.6%)</tspan></text>
 <text x="408.0" y="334.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Thu</text>
 <rect x="444.0" y="326" width="236.0" height="9" rx="4.5" fill="#21262d"/>
 <rect x="444.0" y="326" width="218.0" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="334.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,742<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (19.2%)</tspan></text>
+<text x="776.0" y="334.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,742<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (19.0%)</tspan></text>
 <text x="408.0" y="354.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Fri</text>
 <rect x="444.0" y="346" width="236.0" height="9" rx="4.5" fill="#21262d"/>
-<rect x="444.0" y="346" width="173.4" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="354.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,386<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (15.2%)</tspan></text>
+<rect x="444.0" y="346" width="175.4" height="9" rx="4.5" fill="url(#dow)"/>
+<text x="776.0" y="354.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">1,402<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (15.3%)</tspan></text>
 <text x="408.0" y="374.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#7d8590" text-anchor="start">Sat</text>
 <rect x="444.0" y="366" width="236.0" height="9" rx="4.5" fill="#21262d"/>
-<rect x="444.0" y="366" width="44.9" height="9" rx="4.5" fill="url(#dow)"/>
-<text x="776.0" y="374.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">359<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (3.9%)</tspan></text>
+<rect x="444.0" y="366" width="52.1" height="9" rx="4.5" fill="url(#dow)"/>
+<text x="776.0" y="374.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#b1bac4" font-weight="400">416<tspan fill="#7d8590" font-size="11.5" font-weight="400"> (4.5%)</tspan></text>
 </svg>
