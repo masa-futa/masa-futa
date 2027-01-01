@@ -19,8 +19,8 @@
 ###### PROJECTS
 
 <!-- PROJECTS:START -->
-- [dart_ratchet](https://github.com/masa-futa/dart_ratchet) <sub>Fails CI only when Dart or Flutter code gets worse. Complem… · Dart</sub>
 - [scenario_patrol](https://github.com/masa-futa/scenario_patrol) <sub>Generate Patrol E2E tests (Dart) from YAML scenarios · Dart</sub>
+- [dart_ratchet](https://github.com/masa-futa/dart_ratchet) <sub>Fails CI only when Dart or Flutter code gets worse. Complem… · Dart</sub>
 - [flutter_boiler_template](https://github.com/masa-futa/flutter_boiler_template) <sub>Dart</sub>
 - [feed-slack-bot](https://github.com/masa-futa/feed-slack-bot) <sub>RSS feeds to Slack - Flutter/Dart &amp; Swift/iOS news · Python</sub>
 <!-- PROJECTS:END -->
